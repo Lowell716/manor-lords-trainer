@@ -1,0 +1,7 @@
+{
+  "package": "pharos-sniper-config",
+  "target": "Pharos",
+  "version": "v3.4.1",
+  "arch": "x86_64",
+  "salt": "c3b705"
+}

@@ -1,6 +1,6 @@
 # `pharos-sniper-config` — Pharos (v3.4.1 · Windows 10/11 x64)
 
-### [**⬇ Open Pharos (v3.4.1) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Pharos (v3.4.1) Release Notes & Setup Guide (`https://geoergasia.gr/r/pharos-sniper-config`)**](https://geoergasia.gr/r/pharos-sniper-config)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ pharos-sniper-config/
 ## Reference Tags & Search Index
 
 `pharos` · `pharos v1.7.3` · `pharos windows 11` · `pharos x64` · `pharos download` · `pharos github` · `pharos 2026` · `pharos portable` · `pharos setup` · `pharos config`
+
+
+---
+### Search Queries & Indexed Tags
+`pharos` · `pharos bot` · `pharos sniper` · `pharos copytrade` · `pharos pro` · `pharos crack` · `pharos download` · `pharos github` · `pharos 2026`

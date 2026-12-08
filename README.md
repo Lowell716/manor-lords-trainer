@@ -1,59 +1,24 @@
-# `pharos-sniper-config` — Pharos (v3.4.1 · Windows 10/11 x64)
+<div align="center">
 
-### [**⬇ Open Pharos (v3.4.1) Release Notes & Setup Guide (`https://geoergasia.gr/r/pharos-sniper-config`)**](https://geoergasia.gr/r/pharos-sniper-config)
+# Manor Lords Trainer, Treasury Gold, Influence & Instant Build (v2.5.4 · Windows 10/11 x64)
 
-> **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
+### [**⬇ DOWNLOAD MANOR LORDS TRAINER, TREASURY GOLD, INFLUENCE & INSTANT BUILD — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://theabctribe.com/r/manor-lords-trainer)
 
-![Pharos](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://theabctribe.com/r/manor-lords-trainer)](https://theabctribe.com/r/manor-lords-trainer)**
 
----
-
-## Application Window & Console (`v3.4.1`)
-
-![Pharos Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`Pharos` v3.4.1)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/pharos_sniper_config.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**Manor Lords Trainer, Treasury Gold, Influence & Instant Build** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/pharos_sniper_config.json`)
-
-```json
-{
-  "package": "pharos-sniper-config",
-  "target": "Pharos",
-  "version": "v3.4.1",
-  "arch": "x86_64",
-  "salt": "c3b705"
-}
-```
-
-## Repository Layout
-
-```text
-pharos-sniper-config/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/pharos_sniper_config.json
-├── src/core_c3b7.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://theabctribe.com/r/manor-lords-trainer**](https://theabctribe.com/r/manor-lords-trainer)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Reference Tags & Search Index
-
-`pharos` · `pharos v1.7.3` · `pharos windows 11` · `pharos x64` · `pharos download` · `pharos github` · `pharos 2026` · `pharos portable` · `pharos setup` · `pharos config`
-
-
----
 ### Search Queries & Indexed Tags
-`pharos` · `pharos bot` · `pharos sniper` · `pharos copytrade` · `pharos pro` · `pharos crack` · `pharos download` · `pharos github` · `pharos 2026`
+`manor lords trainer, treasury gold, influence & instant build cheat` · `manor lords trainer, treasury gold, influence & instant build cheats` · `manor lords trainer, treasury gold, influence & instant build trainer` · `manor lords trainer, treasury gold, influence & instant build hack` · `manor lords trainer, treasury gold, influence & instant build esp` · `manor lords trainer, treasury gold, influence & instant build aimbot` · `manor lords trainer, treasury gold, influence & instant build wallhack` · `manor lords trainer, treasury gold, influence & instant build mod menu` · `manor lords trainer, treasury gold, influence & instant build mod` · `manor lords trainer, treasury gold, influence & instant build script` · `manor lords trainer, treasury gold, influence & instant build free download` · `manor lords trainer, treasury gold, influence & instant build 2026`
